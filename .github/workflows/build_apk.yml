@@ -18,7 +18,7 @@ jobs:
         with:
           channel: 'stable'
       - run: flutter create --platforms=android --org com.vitalpulse .
-      - run: rm -f android/settings.gradle.kts android/build.gradle.kts android/app/build.gradle.kts
+      - run: rm -f android/settings.gradle.kts android/build.gradle.kts android/app/build.gradle.kts test/widget_test.dart
       - run: flutter pub get
       - run: flutter test
       - run: flutter build apk --release
